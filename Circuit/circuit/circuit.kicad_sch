@@ -864,6 +864,163 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "New_Library:STEP_UP"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "STEP_UP_0_1"
+				(rectangle
+					(start -6.35 5.08)
+					(end 6.35 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "STEP_UP_1_1"
+				(text "STEP UP\n"
+					(at 0 6.096 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 8.89 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Slide_DPDT"
 			(pin_names
 				(offset 0)
@@ -1147,7 +1304,13 @@
 		(at 46.99 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0d62cd39-cffe-4177-8f10-ba1cac64f1f6")
+		(uuid "24535733-ed72-4895-9d5f-17d8fbb07a5f")
+	)
+	(junction
+		(at 49.53 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f671559-e517-4396-9316-7539bcccfc8e")
 	)
 	(junction
 		(at 40.64 115.57)
@@ -1160,12 +1323,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1b629ee-d6f2-4fbe-b4da-0401562730cd")
-	)
-	(junction
-		(at 49.53 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c4573a34-f850-4943-9c32-232fbe3f8237")
 	)
 	(junction
 		(at 48.26 119.38)
@@ -1205,13 +1362,33 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 127) (xy 50.8 127)
+			(xy 73.66 130.81) (xy 72.39 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1eb168b2-01f0-447a-ae65-3ef84fe102ba")
+		(uuid "131a43ab-2cad-4aa1-a4b4-fba6747db717")
+	)
+	(wire
+		(pts
+			(xy 73.66 129.54) (xy 73.66 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a99c3e4-e2a7-44ff-8ed7-4589c77f5987")
+	)
+	(wire
+		(pts
+			(xy 54.61 130.81) (xy 50.8 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23258446-c25c-4ee0-a21b-7c4967301326")
 	)
 	(wire
 		(pts
@@ -1255,16 +1432,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 127) (xy 50.8 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4019f5fb-2fd2-4a12-9041-088b105acbd4")
-	)
-	(wire
-		(pts
 			(xy 40.64 104.14) (xy 40.64 115.57)
 		)
 		(stroke
@@ -1285,6 +1452,26 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 125.73) (xy 73.66 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "547a826f-1868-481b-8d91-3ed8703ee780")
+	)
+	(wire
+		(pts
+			(xy 49.53 125.73) (xy 54.61 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5be3f77e-ada5-496c-b880-aa094ffcc016")
+	)
+	(wire
+		(pts
 			(xy 33.02 124.46) (xy 33.02 137.16)
 		)
 		(stroke
@@ -1302,16 +1489,6 @@
 			(type default)
 		)
 		(uuid "5d69a3e0-6629-4f61-9283-f539b30f206d")
-	)
-	(wire
-		(pts
-			(xy 50.8 134.62) (xy 46.99 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6355de40-4351-4e86-9a85-9f0f995475fc")
 	)
 	(wire
 		(pts
@@ -1342,6 +1519,26 @@
 			(type default)
 		)
 		(uuid "6e074ae6-a291-4c88-a25f-19b30a19237b")
+	)
+	(wire
+		(pts
+			(xy 50.8 130.81) (xy 50.8 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70dcb661-d4b4-4aa7-9c49-3913219a5dfe")
+	)
+	(wire
+		(pts
+			(xy 50.8 134.62) (xy 46.99 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "729f9f6e-1e6d-4ed8-920b-b18b0b4ce647")
 	)
 	(wire
 		(pts
@@ -1415,13 +1612,23 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 132.08) (xy 49.53 124.46)
+			(xy 49.53 132.08) (xy 49.53 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8cd6afe1-b701-4c63-b664-a0e5a9d2327c")
+	)
+	(wire
+		(pts
+			(xy 72.39 125.73) (xy 73.66 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d504369-2ad1-4371-b6e3-4b7d56e30bad")
 	)
 	(wire
 		(pts
@@ -1465,16 +1672,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 129.54) (xy 50.8 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0d423a7-9ba5-4c91-8c29-068753af406f")
-	)
-	(wire
-		(pts
 			(xy 49.53 111.76) (xy 57.15 111.76)
 		)
 		(stroke
@@ -1495,26 +1692,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 129.54) (xy 50.8 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb91b561-dfa9-4c65-915f-04b187570476")
-	)
-	(wire
-		(pts
-			(xy 50.8 124.46) (xy 49.53 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f29b2a8b-db9f-4282-8e9d-892da20a0106")
-	)
-	(wire
-		(pts
 			(xy 36.83 134.62) (xy 36.83 132.08)
 		)
 		(stroke
@@ -1522,6 +1699,16 @@
 			(type default)
 		)
 		(uuid "f4e6d909-58ae-4c94-9e13-74256221f271")
+	)
+	(wire
+		(pts
+			(xy 49.53 125.73) (xy 49.53 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f50ba19e-36d1-4c8d-a353-b9eeb5544706")
 	)
 	(wire
 		(pts
@@ -1615,7 +1802,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 60.96 129.54 180)
+		(at 78.74 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1625,7 +1812,7 @@
 		(dnp no)
 		(uuid "0a2404ff-d1fa-41e4-a5e6-11bf456318ef")
 		(property "Reference" "J2"
-			(at 62.23 126.9999 0)
+			(at 80.01 126.9999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1637,7 +1824,7 @@
 			)
 		)
 		(property "Value" "Motor"
-			(at 55.88 124.206 0)
+			(at 73.66 124.206 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1648,7 +1835,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 129.54 0)
+			(at 78.74 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1659,7 +1846,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 129.54 0)
+			(at 78.74 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1670,7 +1857,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 60.96 129.54 0)
+			(at 78.74 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1690,6 +1877,93 @@
 			(project "circuit"
 				(path "/dc48262f-3c6d-4ff5-bfbd-6a443704d2b5"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "New_Library:STEP_UP")
+		(at 63.5 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11eef34a-085e-4124-a7a3-36bb630515ac")
+		(property "Reference" "U2"
+			(at 63.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 63.5 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "c7627805-c928-4bb1-b011-c5ce57ff2c56")
+		)
+		(pin ""
+			(uuid "b66d8047-c464-45e9-a116-3f8351e2b9f0")
+		)
+		(pin ""
+			(uuid "e73481bb-eaeb-4ee8-af5d-6acab2f9e4b3")
+		)
+		(pin ""
+			(uuid "d51da748-6276-497e-b9c5-ebff6179aa52")
+		)
+		(instances
+			(project "circuit"
+				(path "/dc48262f-3c6d-4ff5-bfbd-6a443704d2b5"
+					(reference "U2")
 					(unit 1)
 				)
 			)
