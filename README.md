@@ -6,13 +6,13 @@ This is a compact, rechargeable DIY electric screwdriver built around a JGA25-37
 
 ## Images
 ![Angled Cross Section of the Assemblled Version](/Images/Angled%20Cross%20Section.jpg)
-Angled Cross Section of the Assemblled Version
+*Angled Cross Section of the Assemblled Version*
 
 ![Cross Section of the Assemblled Version](/Images/Cross%20Section.jpg)
-Cross Section of the Assemblled Version
+*Cross Section of the Assemblled Version*
 
 ![The Circuit of the Screwdriver](/Images/circuit.jpg)
-The Circuit of the Screwdriver
+*The Circuit of the Screwdriver*
 
 ![The outer enclosure](/Images/Enclosure.jpg)
-The outer enclosure
+*The outer enclosure*
