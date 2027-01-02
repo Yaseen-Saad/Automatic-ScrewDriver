@@ -1,0 +1,11 @@
+Part,Type,Quantity,Unit price (EGP),Line total (EGP),Link,Vendor,Funding,Notes
+JGA25-370 12V 130 RPM Motor,Part,1,250.00,250.00,https://www.ram-e-shop.com/ar/shop/dc-jga25-370-12v-130rpm-without-encoder-25ga370-dc-geared-motor-12vdc-130-rpm-9327,Ram Electronics,Grant,
+18650 Battery,Part,2,165.00,330.00,https://makerselectronics.com/product/sony-murata-us18650vtc6-3-6v-3000mah/,Makers,Grant,
+Battery Charging circuit,Part,1,50.00,50.00,https://www.ram-e-shop.com/shop/kit-li-2s-charger-2s-8-4v-2a-18650-lithium-battery-charger-module-usb-type-c-9295,Ram Electronics,Grant,
+3-Ways Switch,Part,1,13.00,13.00,https://www.ram-e-shop.com/shop/toggle-6pin-3state-toggle-switch-6-pin-3-position-mts-203-6889,Ram Electronics,Grant,
+Flexible Shaft,Part,1,62.90,62.90,https://www.amazon.eg/-/en/Flexible-Shaft-Connecting-Electric-Drill/dp/B091C89QP9/ref=dp_fod_d_sccl_1/702-9141654-1898055?pd_rd_w=Js5wE&content-id=amzn1.sym.a25b0d1c-07fd-4328-9640-097dd8f26263&pf_rd_p=a25b0d1c-07fd-4328-9640-097dd8f26263&pf_rd_r=5QP6RQDE3Y65795WF2B0&pd_rd_wg=qBd3M&pd_rd_r=cb859873-2ee7-4b1a-b1de-7e4b9e070f10&pd_rd_i=B091C89QP9&psc=1,Amazon,Grant,
+Screwdriver Bit Holder,Part,1,140.00,140.00,https://etawredat.com/products/yt-0466,ETawredat,Grant,
+Small Coupling Size 4x8mm,Part,1,50.00,50.00,https://fluxelectronix.com/shop/4x8mm-aluminum-rigid-coupling-anodized-blue/,Flux Electronics,Grant,
+DC-DC Step Up Voltage Converter Adjustable 5A XL6019,Part,1,90.00,90.00,https://www.ram-e-shop.com/shop/dc-dc-207-dc-dc-step-up-voltage-converter-adjustable-5a-xl6019-3-32vdc-to-5-35vdc-sku-dc207-9205,Ram Electronics,Grant,
+BMS 2S,Part,1,65.00,65.00,https://www.ram-e-shop.com/shop/bms-2s-10a-bms-2-string-7-4v-10a-9147,Ram Electronics,Grant,
+Total,,,,1050.90,,,,
